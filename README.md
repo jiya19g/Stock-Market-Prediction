@@ -39,8 +39,8 @@ Apple Inc. (AAPL) was chosen because:
 - [BiLSTM_individual_model.ipynb](BiLSTM_individual_model.ipynb)  
 - [Catboost_individual_model.ipynb](Catboost_individual_model.ipynb)  
 - [LightGBM_individual_model.ipynb](LightGBM_individual_model.ipynb)  
-- [RandomForestRegressor_individual_model.ipynb](RandomForestRegressor_individual_model.ipynb)  
-- [XGBoost + CatBoost + LightGBM → Random Forest.ipynb](XGBoost + CatBoost + LightGBM → Random Forest.ipynb)  
+- [RandomForestRegressor_individual_model.ipynb](RandomForestRegressor_individual_model.ipynb)
+- [XGBoost + CatBoost + LightGBM → Random Forest.ipynb](XGBoost_+_CatBoost_+_LightGBM_→_Random_Forest.ipynb)
 - [XGBoost_individual_model.ipynb](XGBoost_individual_model.ipynb)  
 
 Open any notebook in Jupyter or VS Code to inspect implementation details and cell outputs.
